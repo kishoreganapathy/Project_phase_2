@@ -1,0 +1,30 @@
+Skeleton-Based Human Action Recognition With Global Context-Aware Attention LSTM Networks.   https://ieeexplore.ieee.org/document/8226767
+A Systematic Review of Skeleton-Based Action Recognition: Methods, Challenges, and Future Directions   https://ieeexplore.ieee.org/document/11282488
+A Comprehensive Survey of RGB-Based and Skeleton-Based Human Action Recognition   https://ieeexplore.ieee.org/document/10143178
+A Review of Computer Vision-Based Monitoring Approaches for Construction Workers Work-Related Behaviors https://ieeexplore.ieee.org/document/10382522
+Enhancing Crowd Safety at Hajj: Real-Time Detection of Abnormal Behavior Using YOLOv9  https://ieeexplore.ieee.org/document/10902052
+STAR: An STGCN ARchitecture for Skeleton-Based Human Action Recognition https://ieeexplore.ieee.org/document/10071710
+Hypergraph Neural Network for Skeleton-Based Action Recognition  https://ieeexplore.ieee.org/document/9329123
+Feedback Graph Convolutional Network for Skeleton-Based Action Recognition  https://ieeexplore.ieee.org/document/9626596
+Spatiotemporal-Spectral Graph Convolutional Networks For Skeleton-Based Action Recognition  https://ieeexplore.ieee.org/document/9455987
+View Adaptive Neural Networks for High Performance Skeleton-Based Human Action Recognition  https://ieeexplore.ieee.org/document/8630687
+Long-Term Temporal Convolutions for Action Recognition   https://ieeexplore.ieee.org/document/7940083
+Spatiotemporal Multiplier Networks for Video Action Recognition   https://ieeexplore.ieee.org/document/8100270
+Understanding Transit Scenes: A Survey on Human Behavior-Recognition Algorithms  https://ieeexplore.ieee.org/document/5276836
+
+Semantics-Guided Neural Networks for Efficient Skeleton-Based Human Action Recognition  https://ieeexplore.ieee.org/document/9156830
+Disentangling and Unifying Graph Convolutions for Skeleton-Based Action Recognition   https://ieeexplore.ieee.org/document/9156556
+Spatio-Temporal Inception Graph Convolutional Networks  https://ieeexplore.ieee.org/document/9894468
+Brain and Cognitive Science Inspired Deep Learning  https://ieeexplore.ieee.org/document/10834593
+On the Benefits of 3D Pose and Tracking for Human Action Recognition  https://ieeexplore.ieee.org/document/10203322
+Smart Surveillance Activity Recognition in Human-Centric Monitoring https://ieeexplore.ieee.org/document/10497259
+Two-Stream Adaptive Graph Convolutional Networks for Skeleton-Based Action Recognition https://ieeexplore.ieee.org/document/8953648
+Skeleton-Based Action Recognition With Spatial Reasoning and Temporal Stack Learning  https://arxiv.org/abs/1805.02335
+Skeleton-Based Action Recognition With Shift Graph Convolutional Network  https://ieeexplore.ieee.org/document/9157077
+Disentangling and Unifying Graph Convolutions for Skeleton-Based Action Recognition https://ieeexplore.ieee.org/document/9156556
+Spatial-Temporal Attention-Based Graph Convolutional Networks for Action Recognition https://ieeexplore.ieee.org/abstract/document/10920612
+Skeleton-Based Action Recognition With Convolutional Neural Networks https://ieeexplore.ieee.org/document/8026285
+Spatial Temporal Graph Convolutional Networks for Skeleton-Based Action Recognition https://arxiv.org/abs/1801.07455
+Predict & Cluster: Unsupervised Skeleton-Based Action Recognition https://ieeexplore.ieee.org/document/9156919
+Learning Discriminative Motion Features Through Deep Neural Networks for Action Recognition  https://ieeexplore.ieee.org/document/9665132
+Multi-Stream Graph Convolutional Networks for Skeleton-Based Action Recognition https://ieeexplore.ieee.org/document/10831761
